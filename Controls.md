@@ -1,6 +1,8 @@
 As long as there is no help available within the application, this tutorial serves as orientation.
 
 ## First Person View
+<img src="https://user-images.githubusercontent.com/22802109/161798736-480e4b5f-da84-42c6-851c-1cca3ab99ef0.png" width="400">
+
 | Option           | Key               |
 |:-----------------|:------------------|
 | Move Forward     | W                 |
@@ -11,6 +13,8 @@ As long as there is no help available within the application, this tutorial serv
 | Toggle Interface | Right Mouse Click |
 
 ## First Person View _(with interface open)_
+<img src="https://user-images.githubusercontent.com/22802109/161799688-2efc2425-0fa6-427a-bb5d-b1df54a6bb05.png" width="400">
+
 | Option                | Key               | Note                                                       |
 |:----------------------|:------------------|:-----------------------------------------------------------|
 | Toggle Interface      | Right Mouse Click |                                                            |
@@ -19,6 +23,9 @@ As long as there is no help available within the application, this tutorial serv
 
 ## Doll House View
 The **Doll House View** is accessed via the map button in the lower left _(with the interface open)_.
+
+<img src="https://user-images.githubusercontent.com/22802109/161800119-2de543cd-8f0f-4ec2-a3b9-f5a5a2b932f2.png" width="400">
+
 | Option                | Key                   | Note |
 |:----------------------|:----------------------|:-----|
 | Rotate Camera Up      | W                     |      |
@@ -31,6 +38,9 @@ The **Doll House View** is accessed via the map button in the lower left _(with 
 
 ## Detail View
 The detail view is opened after left-clicking on an exhibit with the magnifying glass.
+
+<img src="https://user-images.githubusercontent.com/22802109/161799967-c6bbc097-183a-403b-8964-f5fdbfd7b09c.png" width="400">
+
 | Option                | Key                   | Note                                                                                               |
 |:----------------------|:----------------------|:---------------------------------------------------------------------------------------------------|
 | Rotate Model          | Left Click Drag       | Hold down the left mouse button when you are over the model on the left side to rotate the object. |
