@@ -1,5 +1,5 @@
-# Tutorial / Navigation
 As long as there is no help available within the application, this tutorial serves as orientation.
+
 ## First Person View
 | Option           | Key               |
 |:-----------------|:------------------|
@@ -28,3 +28,10 @@ The **Doll House View** is accessed via the map button in the lower left _(with 
 | Interface Interaction | Left Mouse Click      |      |
 | Zoom Camera In        | Mouse Wheel Forward   |      |
 | Zoom Camera Out       | Mouse Wheel Backwards |      |
+
+## Detail View
+The detail view is opened after left-clicking on an exhibit with the magnifying glass.
+| Option                | Key                   | Note                                                                                               |
+|:----------------------|:----------------------|:---------------------------------------------------------------------------------------------------|
+| Rotate Model          | Left Click Drag       | Hold down the left mouse button when you are over the model on the left side to rotate the object. |
+| Interface Interaction | Left Mouse Click      |                                                                                                    |
