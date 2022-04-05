@@ -24,25 +24,14 @@ As long as there is no help available within the application, this tutorial serv
 </table>
 
 ## First Person View _(with interface open)_
-<table>
-   <tr>
-       <td>Controls</td>
-       <td>Preview</td>
-   </tr>
-   <tr>
-       <td>
+
+<img src="https://user-images.githubusercontent.com/22802109/161799688-2efc2425-0fa6-427a-bb5d-b1df54a6bb05.png" width="400">
 
 | Option                | Key               | Note                                                       |
 |:----------------------|:------------------|:-----------------------------------------------------------|
 | Toggle Interface      | Right Mouse Click |                                                            |
 | Interface Interaction | Left Mouse Click  |                                                            |
 | Exhibit Interaction   | Left Mouse Click  | Stay close to an exhibit until a magnifying glass appears. |
-
-</td>
-        <td><img src="https://user-images.githubusercontent.com/22802109/161799688-2efc2425-0fa6-427a-bb5d-b1df54a6bb05.png" width="400"></td>
-
-   </tr>
-</table>
 
 ## Doll House View
 The **Doll House View** is accessed via the map button in the lower left _(with the interface open)_.
